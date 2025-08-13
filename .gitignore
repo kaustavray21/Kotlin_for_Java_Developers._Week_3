@@ -1,0 +1,5 @@
+# Project exclude paths
+/.gradle/
+/build/
+/Nice String/Task/build/
+/Taxi Park/Task/build/
